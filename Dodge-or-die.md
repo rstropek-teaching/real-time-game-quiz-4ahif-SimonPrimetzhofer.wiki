@@ -6,12 +6,12 @@ This mobile game is played by two users at the same time.
 There are three columns, where on player places a heavy object, and the other player places his character.
 If both players are ready, the heavy object falls down..
 * Heavy object hits 
-..* Players don't switch sides
-..* Player with heavy object gets two points
-..* Sides remain the same until the heavy object misses the character
+.. Players don't switch sides
+.. Player with heavy object gets two points
+.. Sides remain the same until the heavy object misses the character
 * Heavy object misses character
-..* Players switch sides and character gets one point
-..* Previous character now places the heavy object
+.. Players switch sides and character gets one point
+.. Previous character now places the heavy object
 
 The game continues until one player has reached exactly 15 points
 If one player reaches more than 15 points, he gets one minus point.
