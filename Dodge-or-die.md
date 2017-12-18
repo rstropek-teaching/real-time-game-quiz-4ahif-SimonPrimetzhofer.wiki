@@ -17,3 +17,10 @@ The game continues until one player has reached exactly 15 points
 If one player reaches more than 15 points, he gets -5 points.
 
 # Technical information
+
+* Websockets for data exchange between mobile devices and server instance
+* Game stores difference between points of each game in a database with the two usernames
+  * Highest score is shown during the game
+  * All games can be viewed in an extra page
+* Objects are Canvas-elements
+* Implementation of course in Typescript
