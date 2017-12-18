@@ -14,4 +14,6 @@ If both players are ready, the heavy object falls down..
   * Previous character now places the heavy object
 
 The game continues until one player has reached exactly 15 points
-If one player reaches more than 15 points, he gets one minus point.
+If one player reaches more than 15 points, he gets -5 points.
+
+# Technical information
