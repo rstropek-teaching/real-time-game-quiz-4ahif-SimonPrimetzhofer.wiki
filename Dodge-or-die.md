@@ -4,6 +4,11 @@
 
 This mobile game is played by two users at the same time.
 There are three columns, where on player places a heavy object, and the other player places his character.
+
+* Two roles
+  * Dodger
+  * Killer
+
 If both players are ready, the heavy object falls down..
 * Heavy object hits 
   * Players don't switch sides
@@ -15,6 +20,8 @@ If both players are ready, the heavy object falls down..
 
 The game continues until one player has reached exactly 15 points
 If one player reaches more than 15 points, he gets -5 points.
+
+
 
 # Technical information
 
